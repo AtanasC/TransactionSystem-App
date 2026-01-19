@@ -1,0 +1,45 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build Folders
+**/bin/
+**/obj/
+**/out/
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# Test results
+**/TestResults/
+*.trx
+
+# Temporary files
+*.log
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore local database file
+TransactionSystem.App/Data/transactions.db
+
+# Ignore old database backups
+TransactionSystem.App/Data/DB_backups/
+
+# Ignore SQL query scripts folder
+TransactionSystem.App/Data/SQL_Queries/

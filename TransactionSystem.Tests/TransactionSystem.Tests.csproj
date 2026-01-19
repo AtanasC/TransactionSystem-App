@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Test SDK for running .NET tests -->
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
+
+    <!-- NUnit core framework -->
+    <PackageReference Include="NUnit" Version="4.3.2" />
+
+    <!-- NUnit Test Adapter for VS Test Explorer / dotnet test -->
+    <PackageReference Include="NUnit3TestAdapter" Version="5.0.0" />
+
+    <!-- Optional: NUnit analyzers for code quality -->
+    <PackageReference Include="NUnit.Analyzers" Version="4.7.0" />
+
+    <!-- Code coverage -->
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Reference to your main app project -->
+    <ProjectReference Include="..\TransactionSystem.App\TransactionSystem.App.csproj" />
+  </ItemGroup>
+
+</Project>
